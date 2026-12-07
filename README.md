@@ -1,97 +1,160 @@
 # Kartavya.exe // PORTFOLIO_V2
 
-```
-    ___    ____  __  ______    __  ___          ____  ____  ____  __________________  __    ________ 
+```text
+    ___    ____  __  ______    __  ___          ____  ____  ____  __________________  __    ________
    /   |  / __ \/ / / / __ \  /  |/  /         / __ \/ __ \/ __ \/_  __/ ____/ __ \/ /   /  _/ __ \
   / /| | / /_/ / /_/ / /_/ / / /|_/ /  ______ / /_/ / / / / /_/ / / / / /_  / / / / /    / // / / /
- / ___ |/ _, _/ __  / __  | / /  / /  /_____// ____/ /_/ / _, _/ / / / __/ / /_/ / /____/ // /_/ / 
-/_/  |_/_/ |_/_/ /_/_/ |_| /_/  /_/         /_/    \____/_/ |_| /_/ /_/    \____/_____/___/\____/  
-                                                            
+ / ___ |/ _, _/ __  / __  | / /  / /  /_____// ____/ /_/ / _, _/ / / / __/ / /_/ / /____/ // /_/ /
+/_/  |_/_/ |_/_/ /_/_/ |_| /_/  /_/         /_/    \____/_/ |_| /_/ /_/    \____/_____/___/\____/
+
 >> SYSTEM_STATUS: ONLINE
 >> THEME: NEO_BRUTALISM
 >> VERSION: 2.0.0
+>> DEVELOPER: KARTAVYA KAMONE
 ```
 
-> **WARNING**: This is NOT a standard portfolio. It is a raw, unfiltered expression of code. No cookies. No trackers. Just pure HTML, CSS, and JS anarchy.
+> **WARNING:** This is not another conventional portfolio. It's a digital playground built to challenge predictable design patterns. Bold visuals, unconventional layouts, interactive elements, and code-driven creativity.
 
 ---
 
-## /// MANIFESTO
+## /// 01. MANIFESTO
 
-**Design is dying.** The web has become a sea of identical, sanitized templates. We are here to break the grid.
-This portfolio embraces **Neo-Brutalism**:
-- High Contrast
-- Raw Typography
-- Asymmetrical Layouts
-- "Ugly" on Purpose
+**The web doesn't have to look the same.**
 
-It's not about being pretty. It's about being **BOLD**.
+In a world full of repetitive templates and predictable interfaces, this portfolio takes a different approach.
+
+Inspired by **Neo-Brutalism**, the design focuses on:
+
+- High-contrast colors and bold visual elements.
+- Raw and expressive typography.
+- Asymmetrical layouts and unconventional spacing.
+- Interactive animations and micro-interactions.
+- Minimal distractions with maximum personality.
+
+It's not about following design trends. It's about building something that stands out.
 
 ---
 
-## /// TECH_STACK
+## /// 02. ABOUT_THE_DEVELOPER
+
+```text
+IDENTITY     : Kartavya P. Kamone
+ROLE         : Software Engineer | Backend Developer
+FOCUS        : Backend Systems | Full-Stack Development | AI
+LOCATION     : Nagpur, Maharashtra, India
+AVAILABILITY : Open to Opportunities
+```
+
+I'm a software developer passionate about building practical digital products, scalable backend systems, and interactive web experiences.
+
+I enjoy working across the stack, solving engineering problems, exploring emerging technologies, and turning ideas into functional applications.
+
+**CURRENT_OBJECTIVE:** Build, experiment, learn, and ship products that solve real-world problems.
+
+---
+
+## /// 03. TECH_STACK
 
 | COMPONENT | TECHNOLOGY | STATUS |
 | :--- | :--- | :--- |
 | **CORE** | `HTML5` | [OPTIMIZED] |
-| **STYLING** | `TailwindCSS` | [LOADED] |
-| **SCRIPTING** | `Vanilla JS` | [ACTIVE] |
-| **APIs** | `GitHub API` + `LeetCard` | [STREAMING] |
-| **ICONS** | `Remix Icons` | [LINKED] |
-| **FONTS** | `Space Grotesk` + `JetBrains Mono` | [IMPORTED] |
+| **STYLING** | `Tailwind CSS` | [LOADED] |
+| **SCRIPTING** | `Vanilla JavaScript` | [ACTIVE] |
+| **APIs** | `GitHub API` + `LeetCard` | [CONNECTED] |
+| **ICONS** | `Remix Icons` | [INTEGRATED] |
+| **TYPOGRAPHY** | `Space Grotesk` + `JetBrains Mono` | [IMPORTED] |
+| **ANIMATIONS** | `CSS` + `IntersectionObserver` | [RUNNING] |
 
 ---
 
-## /// FEATURES_LOG
+## /// 04. FEATURES_LOG
 
 ### 01. CUSTOM_CURSOR
-> A custom-built cursor that reacts to interactive elements.
-> - **Normal State**: Small crosshair/dot.
-> - **Hover State**: Expands to a Neo-Yellow block with black borders.
+> A custom-built cursor that responds to interactive elements.
+
+- Custom crosshair/dot cursor.
+- Expanding hover state.
+- Neo-Yellow background with contrasting borders.
+- Interactive hover feedback.
 
 ### 02. GLITCH_EFFECTS
-> CSS-only glitch animations on hover states.
-> - `mix-blend-mode: difference` for high contrast.
-> - Random translation keyframes for that "broken" feel.
+> CSS-powered glitch animations for an experimental interface.
+
+- `mix-blend-mode: difference`.
+- Translation-based glitch keyframes.
+- Interactive hover animations.
+- High-contrast visual effects.
 
 ### 03. MARQUEE_SCROLL
 > Infinite scrolling text banners.
-> - Pure CSS animation.
-> - **Direction**: Left-to-Right & Right-to-Left.
+
+- Pure CSS animations.
+- Left-to-right and right-to-left scrolling.
+- Continuous looping text.
+- Dynamic visual movement.
 
 ### 04. REVEAL_ANIMATION
-> Elements reveal themselves as you scroll.
-> - `IntersectionObserver` API.
-> - Smooth translate-Y transitions.
+> Content gradually appears as the user explores the page.
+
+- Powered by `IntersectionObserver API`.
+- Smooth translate-Y transitions.
+- Scroll-triggered element visibility.
+- Improved visual storytelling.
 
 ### 05. CODING_STATS_INTEGRATION
-> Real-time data visualization of development activity.
-> - **Dual-Profile Interface**: Side-by-side GitHub and LeetCode stats.
-> - **Live GitHub API**: Dynamic fetching of Repos, Followers, and Commits.
-> - **LeetCard Integration**: Real-time LeetCode problem-solving heatmap.
-> - **Parallel Layout**: Perfectly balanced columns with mirrored headers and activity matrices.
+> Live coding activity and development statistics.
+
+- **GitHub Integration:** Fetches repositories, followers, and contribution-related data.
+- **LeetCode Integration:** Displays coding progress and problem-solving activity through LeetCard.
+- **Dual-Profile Interface:** GitHub and LeetCode statistics displayed side by side.
+- **Activity Visualization:** Coding activity presented through dedicated visual sections.
 
 ---
 
-## /// FILE_STRUCTURE
+## /// 05. PROJECT_STRUCTURE
 
 ```bash
 .
 ├── Assets/
-│   ├── images/          # [DIR] Project thumbnails & Avatar
-│   └── Resume/          # [DIR] CV PDF file
-├── index.html           # [FILE] Main Entry Point
-└── README.md            # [FILE] You are here
+│   ├── images/          # Project thumbnails and avatar
+│   └── Resume/          # Resume PDF
+│
+├── index.html           # Main portfolio entry point
+│
+└── README.md            # Project documentation
 ```
 
-## /// CONTACT_COORDINATES
+---
 
-**TRANSMISSION OPEN:**
-- **MAIL**: `topiwalaKartavya@gmail.com`
-- **GITHUB**: `Kartavya204`
-- **LOCATION**: `Remote / Earth`
+## /// 06. LIVE_DEPLOYMENT
+
+<https://kartavyapkamone.netlify.app/>
+
+**SYSTEM_ACCESS:** ONLINE
+
+Explore the portfolio to discover my development journey, technical skills, projects, and coding activity.
+
+---
+
+## /// 07. CONNECT_WITH_ME
+
+**TRANSMISSION CHANNELS:**
+
+| PLATFORM | ACCESS |
+| :--- | :--- |
+| **EMAIL** | kamonekartavya@gmail.com |
+| **GITHUB** | [Kartavya204](https://github.com/Kartavya204) |
+| **LINKEDIN** | [Kartavya Kamone](https://linkedin.com/in/kartavya-k) |
+| **PORTFOLIO** | [Live Website](https://kartavyapkamone.netlify.app/) |
 
 > "I build digital products that refuse to be boring."
 
 ---
-**© 2025 Kartavya.exe // SYSTEM_END**
+
+```text
+>> END_OF_TRANSMISSION
+>> SYSTEM_STATUS: STILL_BUILDING
+>> NEXT_UPDATE: IN PROGRESS
+
+© 2026 Kartavya.exe // SYSTEM_END
+```
